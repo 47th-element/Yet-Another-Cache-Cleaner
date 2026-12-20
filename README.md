@@ -16,6 +16,7 @@ This module does it right and in moderation.
 Apps store most of the cache in two locations:
 - `/data/data/package-name/cache`
 - `/storage/emulated/0/Android/data/package-name/cache`
+  
 This module however doesn't remove those directories manually, instead, it calls Android's own cache cleaning command: `cmd package trim-caches LIMIT`. This is the safest and most effective way to remove cache.
 
 The limit is the free-space threshold at which Android stops cleaning. Setting it to 999G means it never stops early, so the full cache is cleared.
