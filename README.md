@@ -37,7 +37,7 @@ The automatic cleaning is triggered by the `service.sh` script in the module, th
 The module depends on a command call in Android, so if the Android version you are running doesn't support it, cleaning will just fail, this is not destructive though, the module will do nothing basically. I have tested the module on Android 10 and Android 16 and it works on both, and reportedly it should work on Android 6 and above (untested).
 
 # To-Do
-1. apply a support check during installation to ensure the cache cleaning command is supported, abort otherwise.
+1. apply a check during installation to ensure the cache cleaning command is supported, abort otherwise.
 
 # License
 GPLv3
