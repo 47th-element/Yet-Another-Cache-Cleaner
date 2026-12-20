@@ -25,7 +25,7 @@ This and simple `fstrim` for both `/data` and `/cache`, Android already runs `fs
 
 The module has an action button which you can use to trigger a manual clean or schedule automatic cleaning, for the reasons above, I do recommend cleaning every 60 days at least, or 90 days if you have plenty of storage and do not necessarily need to free space.
 
-The automatic cleaning is triggered by the `service.sh` script in the module, the script runs once every boot, performs the scheduled clean if one is configured, and then exits. It doesn't keep running in the background.
+The automatic cleaning is triggered by the `service.sh` script in the module, the script runs once every boot, performs the scheduled clean if one is configured and due, and then exits. It doesn't keep running in the background.
 
 # Installation
 1. Download the module zip from this repository.
